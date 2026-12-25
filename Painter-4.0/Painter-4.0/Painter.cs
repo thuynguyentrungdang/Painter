@@ -20,15 +20,30 @@ public record ModMetadata : IModMetadata
     public string Author { get; init; } = "MoxoPixel";
     public List<string>? Contributors { get; init; }
     public SemanticVersioning.Version Version { get; init; } = new("2.0.1");
-    public SemanticVersioning.Range SptVersion { get; init; } = new("~4.1.0");
+    public SemanticVersioning.Range SptVersion { get; init; } = new("~5.0.0");
     public bool HasPrepatcher { get; init; }
     public List<string>? Incompatibilities { get; init; }
     public Dictionary<string, SemanticVersioning.Range>? ModDependencies { get; init; } = new()
     {
-        {"com.wtt.commonlib", new SemanticVersioning.Range("~3.0.0")}
+        {"com.wtt.commonlib", new SemanticVersioning.Range("~4.0.0")}
     };
     public string? Url { get; init; } = "";
     public string? License { get; init; } = "MIT";
+}
+
+// The trader assort and the quests below reference these items, so they have to exist first
+[Injectable(TypePriority = OnLoadOrder.Preload + 1), UsedImplicitly]
+public class PainterModItems(WTTServerCommonLib.WTTServerCommonLib wttServerCommonLib, ItemConfig itemConfig) : IOnLoad
+{
+    private const string GoldenTurdFigurineId = "684db00229850b2f1f7832c1";
+
+    public async Task OnLoadAsync(CancellationToken cancellationToken)
+    {
+        // Quest reward only, keep it out of loot
+        itemConfig.LootableItemBlacklist.Add(GoldenTurdFigurineId);
+
+        await wttServerCommonLib.CustomItemServiceExtended.CreateCustomItems(Assembly.GetExecutingAssembly());
+    }
 }
 
 [Injectable(TypePriority = OnLoadOrder.TraderRegistration + 2), UsedImplicitly]
