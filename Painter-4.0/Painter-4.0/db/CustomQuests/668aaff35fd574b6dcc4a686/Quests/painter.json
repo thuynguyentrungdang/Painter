@@ -58,6 +58,8 @@
       "Fail": []
     },
     "declinePlayerMessage": "painter_1 declinePlayerMessage",
+    "completePlayerMessage": "painter_1 completePlayerMessage",
+    "acceptPlayerMessage": "painter_1 acceptPlayerMessage",
     "description": "painter_1 description",
     "failMessageText": "painter_1 failMessageText",
     "gameModes": [],
@@ -161,6 +163,8 @@
       "Fail": []
     },
     "declinePlayerMessage": "painter_2 declinePlayerMessage",
+    "completePlayerMessage": "painter_2 completePlayerMessage",
+    "acceptPlayerMessage": "painter_2 acceptPlayerMessage",
     "description": "painter_2 description",
     "failMessageText": "painter_2 failMessageText",
     "gameModes": [],
@@ -304,6 +308,8 @@
       "Fail": []
     },
     "declinePlayerMessage": "painter_3 declinePlayerMessage",
+    "completePlayerMessage": "painter_3 completePlayerMessage",
+    "acceptPlayerMessage": "painter_3 acceptPlayerMessage",
     "description": "painter_3 description",
     "failMessageText": "painter_3 failMessageText",
     "gameModes": [],
@@ -457,6 +463,8 @@
       "Fail": []
     },
     "declinePlayerMessage": "painter_4 declinePlayerMessage",
+    "completePlayerMessage": "painter_4 completePlayerMessage",
+    "acceptPlayerMessage": "painter_4 acceptPlayerMessage",
     "description": "painter_4 description",
     "failMessageText": "painter_4 failMessageText",
     "gameModes": [],
@@ -578,6 +586,8 @@
       "Fail": []
     },
     "declinePlayerMessage": "painter_5 declinePlayerMessage",
+    "completePlayerMessage": "painter_5 completePlayerMessage",
+    "acceptPlayerMessage": "painter_5 acceptPlayerMessage",
     "description": "painter_5 description",
     "failMessageText": "painter_5 failMessageText",
     "gameModes": [],
@@ -735,6 +745,8 @@
       "Fail": []
     },
     "declinePlayerMessage": "painter_6 declinePlayerMessage",
+    "completePlayerMessage": "painter_6 completePlayerMessage",
+    "acceptPlayerMessage": "painter_6 acceptPlayerMessage",
     "description": "painter_6 description",
     "failMessageText": "painter_6 failMessageText",
     "gameModes": [],
@@ -904,6 +916,8 @@
       "Fail": []
     },
     "declinePlayerMessage": "painter_7 declinePlayerMessage",
+    "completePlayerMessage": "painter_7 completePlayerMessage",
+    "acceptPlayerMessage": "painter_7 acceptPlayerMessage",
     "description": "painter_7 description",
     "failMessageText": "painter_7 failMessageText",
     "gameModes": [],
@@ -1052,6 +1066,8 @@
       "Fail": []
     },
     "declinePlayerMessage": "painter_8 declinePlayerMessage",
+    "completePlayerMessage": "painter_8 completePlayerMessage",
+    "acceptPlayerMessage": "painter_8 acceptPlayerMessage",
     "description": "painter_8 description",
     "failMessageText": "painter_8 failMessageText",
     "gameModes": [],
@@ -1260,6 +1276,8 @@
       "Fail": []
     },
     "declinePlayerMessage": "painter_9 declinePlayerMessage",
+    "completePlayerMessage": "painter_9 completePlayerMessage",
+    "acceptPlayerMessage": "painter_9 acceptPlayerMessage",
     "description": "painter_9 description",
     "failMessageText": "painter_9 failMessageText",
     "gameModes": [],
@@ -1446,6 +1464,8 @@
       "Fail": []
     },
     "declinePlayerMessage": "painter_10 declinePlayerMessage",
+    "completePlayerMessage": "painter_10 completePlayerMessage",
+    "acceptPlayerMessage": "painter_10 acceptPlayerMessage",
     "description": "painter_10 description",
     "failMessageText": "painter_10 failMessageText",
     "gameModes": [],
@@ -1597,6 +1617,8 @@
       "Fail": []
     },
     "declinePlayerMessage": "painter_11 declinePlayerMessage",
+    "completePlayerMessage": "painter_11 completePlayerMessage",
+    "acceptPlayerMessage": "painter_11 acceptPlayerMessage",
     "description": "painter_11 description",
     "failMessageText": "painter_11 failMessageText",
     "gameModes": [],
@@ -1797,6 +1819,8 @@
       "Fail": []
     },
     "declinePlayerMessage": "painter_12 declinePlayerMessage",
+    "completePlayerMessage": "painter_12 completePlayerMessage",
+    "acceptPlayerMessage": "painter_12 acceptPlayerMessage",
     "description": "painter_12 description",
     "failMessageText": "painter_12 failMessageText",
     "gameModes": [],
