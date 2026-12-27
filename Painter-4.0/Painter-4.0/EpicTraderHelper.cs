@@ -77,9 +77,9 @@ public class EpicTraderHelper(
                     lazyloadedLocaleData.Add($"{newTraderId} FirstName", firstName);
                 }
 
-                if (!lazyloadedLocaleData.TryGetValue($"{newTraderId} NickName", out _))
+                if (!lazyloadedLocaleData.TryGetValue($"{newTraderId} Nickname", out _))
                 {
-                    lazyloadedLocaleData.Add($"{newTraderId} NickName", nickName!);
+                    lazyloadedLocaleData.Add($"{newTraderId} Nickname", nickName!);
                 }
 
                 if (!lazyloadedLocaleData.TryGetValue($"{newTraderId} Location", out _))
