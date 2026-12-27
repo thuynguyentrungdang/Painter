@@ -143,12 +143,12 @@
 
     </Target>
 
-    <!-- Zip a release-ready package (user\mods\$(ProjectName)\...) into artifacts\ -->
+    <!-- Zip a release-ready package (SPT_Runtime\user\mods\$(ProjectName)\...) into artifacts\ -->
     <Target Name="Package" AfterTargets="Build" Condition="'$(Configuration)' == 'Release'">
 
         <PropertyGroup>
             <PackageRoot>$(MSBuildProjectDirectory)\artifacts\$(ProjectName)-$(Version)</PackageRoot>
-            <PackageModDir>$(PackageRoot)\user\mods\$(ProjectName)</PackageModDir>
+            <PackageModDir>$(PackageRoot)\SPT_Runtime\user\mods\$(ProjectName)</PackageModDir>
             <PackageZipPath>$(MSBuildProjectDirectory)\artifacts\$(ProjectName)-$(Version).zip</PackageZipPath>
         </PropertyGroup>
 
