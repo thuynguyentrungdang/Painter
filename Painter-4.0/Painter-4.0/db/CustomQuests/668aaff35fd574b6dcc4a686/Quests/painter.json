@@ -1754,7 +1754,7 @@
           ],
           "value": 1,
           "visibilityConditions": [],
-          "zoneId": "gazel"
+          "zoneIds": ["gazel"]
         },
         {
           "completeInSeconds": 0,
